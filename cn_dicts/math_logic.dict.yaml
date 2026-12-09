@@ -12,6 +12,7 @@ sort: by_weight
 
 # ---- 集合与关系 ----
 一元关系	yi yuan guan xi	1500
+三歧	san qi xing	2500
 三歧性	san qi xing	2500
 不可数集合	bu ke shu ji he	1500
 乘积公理	cheng ji gong li	1500
@@ -62,10 +63,9 @@ sort: by_weight
 禁自反性	jin zi fan xing	1500
 空集公理	kong ji gong li	1500
 笛卡儿积	di ka er ji	1500
-等价关系	deng jia guan xi	1500
 等势	deng shi	2500
-自反关系	zi fan guan xi	1500
-良基关系	liang ji guan xi	1500
+自反	zi fan	1500
+良基	liang ji	1500
 逆像	ni xiang	2500
 逆关系	ni guan xi	2500
 逆映射	ni ying she	2500
